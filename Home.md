@@ -12,4 +12,4 @@ Here are our user stories:
 
 [Story 3 (Rynn)](https://github.com/cs361-W16/Group01/wiki/Story-3---(Rynn))
 
-[Story 4 (Taylor)](https://github.com/cs361-W16/Group01/wiki/Story-3---(Taylor))
+[Story 4 (Taylor)](https://github.com/cs361-W16/Group01/wiki/Story-4-(Taylor))
